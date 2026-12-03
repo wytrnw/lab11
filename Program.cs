@@ -1,1 +1,29 @@
-﻿Console.WriteLine("Hello, World!");
+﻿﻿Console.WriteLine("Шаг 1");
+int[] recordBooks = {1042, 1058, 1071, 1093, 1105};
+int target = 2095;
+bool found = false;
+
+foreach (int number in recordBooks){
+    if (number == target){
+        found = true;
+        break;
+    }
+}
+Console.WriteLine(found ? "Студент найден" : "Студент не найден");
+
+Console.WriteLine("Шаг 2");
+int variant = 177;
+bool isPrime = true;
+
+if (variant < 2){
+    Console.WriteLine("Число не является ни простым, ни составным");
+}
+else{
+    for (int divisor = 2; divisor < variant; divisor++){
+    if (variant % divisor == 0){
+        isPrime = false;
+        break;
+    }
+}
+Console.WriteLine(isPrime ? "Номер варианта простой" : "Номер варианта составной");
+}
